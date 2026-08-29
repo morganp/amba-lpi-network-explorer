@@ -5,3 +5,8 @@
 
 # Local-only for now
 CLAUDE.md
+
+# Claude Design source + runtime, pulled from the design project.
+# Only the bundled public/LPI-Network-Explorer.html is committed.
+public/LPI-Network.dc.html
+public/support.js
